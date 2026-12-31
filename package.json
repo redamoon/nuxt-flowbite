@@ -21,6 +21,7 @@
     "@types/node": "^22.19.0"
   },
   "overrides": {
+    "glob": "^15.0.20",
     "minimatch": "^11.0.25",
     "readdir-glob": "^4.0.1",
     "tar": "^8.2.1"
